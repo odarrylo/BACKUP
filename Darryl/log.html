@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html> 
+    <link rel="stylesheet" href="log.css">
+<head>
+    <title>Funeral Service</title>
+    <script src="log.js"></script>
+</head>
+    
+<body>
+    <div id="mainContent">
+    <header class="header">
+        <h1>Leverage Money Safely</h1>
+        <nav class="header-nav">
+            <a class="logcon" href="">Contact</a>
+            <a class="logcon" href="">About</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Bili mo, Kita namin!</h1>
+        <div style="height:1500px"></div>
+
+        <div class="btn">
+        <a button id="login">Login</a></button>
+        <a button id="reg">Register</a></button>
+        </div>
+    </div>
+        <div class="popup" id="popup">
+        <div class="popup-content">
+            <span class="close" id="close">&times;</span>
+            <h2>Login</h2>
+            <form class="form-element">
+                <label for="username">Username:</label><br>
+                <input type="text" id="username" name="username" required><br><br>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" required><br>
+                <input id="log-pop" type="submit" value="Login">
+            </form>
+        </div>
+        </div>
+        <script>
+            const mainContent = document.getElementById('mainContent');
+            var popup = document.getElementById("popup");
+            var btn = document.getElementById("login");
+            var span = document.getElementsByClassName("close")[0]; 
+            btn.onclick = function() {
+                popup.style.display = "flex";
+                mainContent.classList.add("blurred");
+            }
+            span.onclick = function() {
+                popup.style.display = "none";
+                mainContent.classList.remove("blurred");
+            } 
+            window.onclick = function(event) {
+                if (event.target == popup) {
+                    popup.style.display = "none";
+                    mainContent.classList.remove("blurred");
+                }
+            }   
+        </script>
+
+    <div class="regbox" id="regbox">
+        <span class="regclose" id="regclose">&times;</span>
+            <h2>Register</h2>
+            <form>
+        <div class="Name">
+        <label>Name:</label><br>
+         <input id="fname" type="text" placeholder=" Firstname" name="fname" required><br>
+         <input id="mname" type="text" placeholder=" Middlename" name="mname" required><br>
+        <input id="lname" type="text" placeholder=" Lastname" name="lname" required><br>
+        </div>
+        <div class="Email-Add">
+        <label>Address:</label>
+        <input id="email" type="text" placeholder=" Email Address" name="email" required><br>
+        </div>
+        <div class="Contact-Num">
+        <label>Contact Number:</label>
+        <input id="cnum" type="text" placeholder=" Contact Number" name="con-num" required><br>
+        </div>
+        <div class="Username">
+        <label>Username:</label>
+        <input id="uname" type="text" placeholder=" Username" name="uname" required><br>
+        </div>
+        <div class="Password">
+        <label>Password:</label>
+        <input id="pword" type="password" placeholder=" Password" name="pword" required><br>
+        <label>Confirm Password:</label>
+        <input id="cpword" type="password" placeholder=" Confirm Password" name="con-pword" required>
+        <input id="reg-pop" type="submit" value="Register">
+        </form>
+        </div>
+        <script>
+            var regbox = document.getElementById("regbox");
+            var btn = document.getElementById("reg");
+            var span = document.getElementsByClassName("regclose")[0]; 
+            btn.onclick = function() {
+                regbox.style.display = "flex";
+                mainContent.classList.add("blurred");
+            }
+            span.onclick = function() {
+                regbox.style.display = "none";
+                mainContent.classList.remove("blurred");
+            } 
+            window.onclick = function(event) {
+                if (event.target == regbox) {
+                    regbox.style.display = "none";
+                    mainContent.classList.remove("blurred");
+                }
+            }   
+        </script>
+        </div>
+    </main>
+    <footer>
+    <p>&copy; 2025 St. Leverage Money Safely. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

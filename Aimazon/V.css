@@ -1,0 +1,97 @@
+/* 🟦 Team Member Hover Description with Smooth Animation */
+.member {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 220px;
+  text-align: center;
+  background-color: rgba(255,255,255,0.9);
+  border-radius: 10px;
+  padding: 1.2rem;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+
+.member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid rgba(83,104,114,1);
+  margin-bottom: 10px;
+  transition: transform 0.4s ease;
+}
+
+.member:hover img {
+  transform: scale(1.08);
+}
+
+.member:hover {
+  transform: scale(1.05);
+  background-color: rgba(83,104,114,1);
+  color: white;
+}
+
+/* 🔹 Hidden overlay */
+.member-desc {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  background-color: rgba(10,26,63,0.95);
+  color: white;
+  font-size: 14px;
+  padding: 15px 10px;
+  border-top: 2px solid yellow;
+  opacity: 0;
+  border-radius: 0 0 10px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: none;
+  transition: all 0.6s ease;
+}
+
+/* 🔹 Reveal overlay with animation */
+.member:hover .member-desc {
+  bottom: 0;
+  opacity: 1;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* 🔹 Facebook link inside overlay */
+.fb-link {
+  display: inline-block;
+  color: yellow;
+  font-size: 1.5rem;
+  margin-top: 10px;
+  text-decoration: none;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: color 0.3s ease, transform 0.3s ease, opacity 0.4s ease;
+}
+
+/* 🔹 Animate FB icon when overlay appears */
+.member:hover .fb-link {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s; /* Slight delay for smoothness */
+}
+
+.fb-link:hover {
+  color: #3b5998; /* Facebook blue */
+  transform: scale(1.15);
+}
+
+/* 🔹 Keyframes for fade-up effect */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	  <meta charset="UTF-8">
+	  <title>DU30 Real Estate Guestbook</title>
+	  <link rel="stylesheet" href="style.css">
+	</head>
+	
+	<body>
+	  
+	  <div class="logo">
+		<img src="logo.jpg" alt="DU30 Real Estate Logo">
+	  </div>
+
+	  <h1>Guest Information Form</h1>
+
+	  <form action="process.php" method="post">
+	  
+			<label>Please sign up on our guest list </label><br>
+		
+			<label>First Name:</label>
+			<input type="text" name="first_name" required>
+
+			<label>Last Name:</label>
+			<input type="text" name="last_name" required>
+
+			
+			<p>Contact Information:</p>
+			<label>
+			  <input type="radio" name="contact_pref" value="phone" required> Phone
+			  <input type="radio" name="contact_pref" value="email" required> Email
+			</label>
+
+		
+			<input type="text" name="contact_info" placeholder="Enter phone or email" required>
+
+			
+			<label>City Where You Reside:<label>
+			<select name="city" required>
+			  <option value="">--Select--</option>
+			  <option value="Manila">Manila</option>
+			  <option value="Cebu">Cebu</option>
+			  <option value="Davao">Davao</option>
+			</select>
+
+			
+			<label>Comments:</label>
+			<textarea name="comments" rows="4" cols="40"></textarea>
+
+			<!-- Submit -->
+			<button type="submit">Submit</button>
+	  </form>
+	</body>
+</html>

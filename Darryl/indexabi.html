@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DU30 RealEstate</title>
+    <link rel="stylesheet" href="styleabi.css">
+</head>
+<body>
+
+	<header class = "brand">
+		<img src = "logo.jpg" alt = "Logo" class = "logo">
+		<h1>DU30 RealEstate</h1>
+	</header>
+	
+    <div class="container">
+		<div class="columns">
+			<div class = "guest">
+		
+				<form method="POST" action="resultabi.php">
+			
+				<label>First Name:</label>
+				<input type="text" name="fname" placeholder = "Enter First Name" required>
+
+				<label>Last Name:</label>
+				<input type="text" name="lname" placeholder = "Enter Last Name" required>
+
+				<label>Contact Information:</label>
+				<label><input type="radio" name="contact" value="Phone" required> Phone</label>
+				<label><input type="radio" name="contact" value="Email" required> Email</label>
+				<input type="text" name="contact_value" placeholder = "Enter phone or email" required>
+		
+				<label>City Where You Want to Reside:</label>
+				<select name="city" required>
+					<option value=" "> </option>
+					<option value="Chicago">Chicago</option>
+					<option value="Davao">Davao</option>
+					<option value="Manila">Manila</option>
+				</select>
+
+				<label>Comments:</label>
+				<textarea name="comments"></textarea>
+			</div>
+			 
+			 <br>
+			
+			<div class = "mortgage">	
+				<h3>Mortgage Calculator</h3>
+				<label>Amount Financed:</label>
+				<input type="number" name="amount" required value=" ">
+
+				<label>Interest Rate (%):</label>
+				<input type="number" name="rate" required value=" ">
+
+				<br>
+				<input type="submit" value="Calculate Payment">
+				</form>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

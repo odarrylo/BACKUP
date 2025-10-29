@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #4CAF50;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background: #4CAF50;
+    padding: 20px;
+    color: black;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+form {
+    background: #87CEEB;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.brand{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+logo{
+	width: 60px;
+	height: auto;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"], 
+input[type="number"], 
+textarea, 
+select {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button, input[type="submit"] {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.columns {
+    display: flex;
+    gap: 20px;
+}
+
+.guest {
+	flex: 1;
+    background: #87CEEB;
+    padding: 30px;
+    border-radius: 8px;
+	width: 500px;
+	height: 500px;
+}
+.mortgage{
+	flex: 1;
+    background: olive;
+    padding: 30px;
+    border-radius: 8px;
+	width: 500px;
+	height: 500px;
+}
